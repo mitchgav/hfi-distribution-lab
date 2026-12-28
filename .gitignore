@@ -1,0 +1,14 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+.vs/
+bin/
+obj/
+node_modules/
+dist/
+*.log
+*.bak
+*.mdf
+*.ldf
+*.bacpac
